@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zexus – Sign in</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<div class="bg-art"></div>
+<body>
+
+  <header class="header">
+    <div class="logo">
+        <img src="img/zexus_logo.png" alt="">
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="signin-panel">
+      <h1>Sign in</h1>
+
+      <button class="btn btn-phone">
+        <img src="icons/phone.svg" alt="" />
+        Sign in with phone
+      </button>
+
+      <hr class="divider">
+
+      <button class="btn btn-outline">
+        <img src="icons/mail.svg" alt="" />
+        Sign in with email
+      </button>
+
+      <button class="btn btn-outline">
+        <img src="icons/google.svg" alt="" />
+        Sign in with Google
+      </button>
+
+      <button class="btn btn-outline">
+        <img src="icons/apple.svg" alt="" />
+        Sign in with Apple
+      </button>
+
+      <p class="signup-info">
+        Don't have an account? <a href="#">Sign up now!</a>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    
+
+    document.addEventListener('DOMContentLoaded', function() {
+      // Телефон
+      document.querySelector('.btn-phone').addEventListener('click', function() {
+        alert(' Phone registration mock: OTP would be sent to your phone');
+      });
+      
+      // Email
+      document.querySelectorAll('.btn-outline')[0].addEventListener('click', function() {
+        alert(' Email registration mock: Verification email would be sent');
+      });
+      
+      // Google
+      document.querySelectorAll('.btn-outline')[1].addEventListener('click', function() {
+        alert(' Google OAuth mock: Redirecting to Google authentication');
+      });
+      
+      // Apple
+      document.querySelectorAll('.btn-outline')[2].addEventListener('click', function() {
+        alert(' Apple OAuth mock: Redirecting to Apple authentication');
+      });
+    });
+  </script>
+
+  
+
+</body>
+</html>

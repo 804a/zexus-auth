@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #2f343a;
+    font-family: "Inter", sans-serif;
+    color: white;
+    height: 100vh;          
+    overflow: hidden;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    padding-left: 177px;
+    position: relative;
+}
+
+.signin-panel {
+    width: 328px;
+    text-align: center;
+}
+
+.header {
+  padding: 8px 16px;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  top: 16px;
+  left: 22px;
+}
+
+.logo {
+  color: #ffffff;
+  opacity: 0.95;
+}
+
+.signin-panel h1 {
+  font-size: 36px;
+  margin-bottom: 35px;
+}
+
+.btn {
+  width: 320px;
+  height: 45px;
+  border-radius: 999px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  padding-left: 55px;
+  margin: 10px auto;
+  transition: 0.2s;
+}
+
+.btn img {
+  height: 18px;
+  margin-right: 12px;
+}
+
+.btn-phone {
+  background: #ffffff;
+  color: #000000;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #4e5a6b;
+  color: #d1d6df;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.divider {
+  width: 280px;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  margin: 22px auto;
+}
+
+.signup-info {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #a6acb5;
+}
+
+.signup-info a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-info a:hover {
+  text-decoration: underline;
+}
+
+.bg-art {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 55%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.bg-art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("img/BIG Z.png") no-repeat right center;
+  background-size: contain;      
+}
+
+.bg-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("img/glass circle group.png") no-repeat right center;
+  background-size: contain;
+}
+
+    .mock-buttons-section {
+      margin: 2rem 0;
+      padding: 1.5rem;
+      border: 2px dashed #e0e0e0;
+      border-radius: 12px;
+      background: #f8f9fa;
+    }
+    
+    .mock-buttons-section h3 {
+      margin-top: 0;
+      color: #495057;
+      font-size: 1.1rem;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    
+    .mock-buttons-section h4 {
+      color: #6c757d;
+      font-size: 0.9rem;
+      margin: 1rem 0 0.5rem 0;
+      border-bottom: 1px solid #dee2e6;
+      padding-bottom: 0.25rem;
+    }
+    
+    .mock-form, .mock-oauth, .mock-endpoints {
+      margin-bottom: 1.5rem;
+    }
+    
+    .mock-input {
+      width: 100%;
+      padding: 10px;
+      margin: 0.5rem 0;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    
+    .btn-mock {
+      width: 100%;
+      margin: 0.5rem 0;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+    
+    .btn-mock-success {
+      background-color: #d1e7dd;
+      color: #0f5132;
+      border: 1px solid #badbcc;
+    }
+    
+    .btn-mock-primary {
+      background-color: #cfe2ff;
+      color: #084298;
+      border: 1px solid #9ec5fe;
+    }
+    
+    .btn-mock-google {
+      background-color: #e8f0fe;
+      color: #1a73e8;
+      border: 1px solid #d2e3fc;
+    }
+    
+    .btn-mock-apple {
+      background-color: #000;
+      color: #fff;
+      border: 1px solid #333;
+    }
+    
+    .btn-mock-endpoint {
+      background-color: #fff3cd;
+      color: #856404;
+      border: 1px solid #ffeaa7;
+    }
+    
+    .btn-mock:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .mock-response {
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 12px;
+      border-left: 4px solid;
+    }
+    
+    .mock-response-success {
+      background-color: #d1e7dd;
+      border-left-color: #0f5132;
+    }
+    
+    .mock-response-error {
+      background-color: #f8d7da;
+      border-left-color: #721c24;
+    }
+    
+    .mock-response-info {
+      background-color: #cfe2ff;
+      border-left-color: #084298;
+    }
+    
+    .mock-response pre {
+      margin: 0.5rem 0;
+      white-space: pre-wrap;
+      font-family: 'Courier New', monospace;
+      background: rgba(255,255,255,0.5);
+      padding: 0.5rem;
+      border-radius: 4px;
+    }
+    
+    .mock-response small {
+      color: #6c757d;
+      font-style: italic;
+    }
